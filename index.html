@@ -217,7 +217,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-violet">FYP · XAI</span>
           <div class="proj-content">
             <div class="proj-title">TurbXplain</div>
-            <div class="proj-desc">Explainable predictive maintenance on NASA C-MAPSS (21 sensors, 100 engines). Hybrid LSTM + XGBoost with learned blending (0.88 / 0.12): RMSE 14.89, R² 0.75. Temporal SHAP Waterfall and K-Means degradation fingerprints (fast-burn, slow-decay, sudden-failure).</div>
+            <div class="proj-desc">LSTM + XGBoost ensemble for Remaining Useful Life prediction on NASA C-MAPSS FD001: RMSE 14.33 ± 0.63 (R² 0.87, 5 seeds) on the official test protocol. A 5-seed ablation showed the ensemble's gain is smaller than seed noise. SHAP explanations of the XGBoost component; FastAPI service at 2.3 ms per prediction.</div>
             <div class="proj-tags"><span class="proj-tag">PyTorch</span><span class="proj-tag">XGBoost</span><span class="proj-tag">SHAP</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Streamlit</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/TurbXplain" target="_blank">GitHub</a>
@@ -231,11 +231,11 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-cyan">Anomaly Detection</span>
           <div class="proj-content">
             <div class="proj-title">NetSentrix</div>
-            <div class="proj-desc">Per-channel LSTM-Autoencoders on NASA SMAP/MSL telemetry (82 channels, 400K+ points), evaluated with precision, recall, F1, ROC-AUC and point-adjusted F1. An Isolation Forest baseline (~0.82 adj-F1) proved hard to beat and changed model selection.</div>
-            <div class="proj-tags"><span class="proj-tag">TensorFlow</span><span class="proj-tag">LSTM-AE</span><span class="proj-tag">Isolation Forest</span><span class="proj-tag">Streamlit</span></div>
+            <div class="proj-desc">Per-channel LSTM-Autoencoders on NASA SMAP/MSL telemetry (81 channels, 509K+ test points), benchmarked against Isolation Forest and a one-line baseline. The baseline caught more events (55/68 vs 30/68); the LSTM-AE raised far fewer false alarms (0.58 vs 3.27 per 1k points). Root-cause attribution validated on 1,000 injected anomalies.</div>
+            <div class="proj-tags"><span class="proj-tag">TensorFlow</span><span class="proj-tag">LSTM-AE</span><span class="proj-tag">Isolation Forest</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">Streamlit</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/NetSentrix" target="_blank">GitHub</a>
-              <a class="proj-link live" href="https://iot-sentinel-aarohigs.streamlit.app/" target="_blank">Live Demo</a>
+              <a class="proj-link live" href="https://netsentrix-aarohigs.streamlit.app/" target="_blank">Live Demo</a>
             </div>
           </div>
         </div>
@@ -245,8 +245,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-blue">RAG · LLM</span>
           <div class="proj-content">
             <div class="proj-title">RAGNova</div>
-            <div class="proj-desc">3-tier RAG: FAISS + BM25 hybrid retrieval with cross-encoder reranking, ~1.4 s median latency. LLM-as-judge eval on a 16-query benchmark: faithfulness 0.86, relevance 0.95; grounding checks flagged 6/16 ungrounded answers.</div>
-            <div class="proj-tags"><span class="proj-tag">LangChain</span><span class="proj-tag">FAISS</span><span class="proj-tag">BM25</span><span class="proj-tag">FastAPI</span><span class="proj-tag">SQLite</span></div>
+            <div class="proj-desc">Document Q&amp;A with FAISS + BM25 rank fusion, cross-encoder reranking and cited Llama 3.1 answers. On a 60-query benchmark, reranking was the only clear gain (Recall@5 0.767 → 0.833). Tested the LLM judge against human labels: it called every answer faithful (κ = 0.00), so its scores are marked unvalidated.</div>
+            <div class="proj-tags"><span class="proj-tag">LangChain</span><span class="proj-tag">FAISS</span><span class="proj-tag">BM25</span><span class="proj-tag">Sentence-Transformers</span><span class="proj-tag">Streamlit</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/RagNova" target="_blank">GitHub</a>
               <a class="proj-link live" href="https://ragnova-aarohi.streamlit.app/" target="_blank">Live Demo</a>
@@ -259,8 +259,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-red">Medical AI · Hackathon</span>
           <div class="proj-content">
             <div class="proj-title">OsteoDetect</div>
-            <div class="proj-desc">Chest X-ray tuberculosis classifier: custom 3-block CNN at ~95.69% validation accuracy vs. an 83.33% ResNet50 transfer baseline, with Grad-CAM to show which lung regions drive each prediction.</div>
-            <div class="proj-tags"><span class="proj-tag">TensorFlow</span><span class="proj-tag">Keras</span><span class="proj-tag">ResNet50</span><span class="proj-tag">Grad-CAM</span></div>
+            <div class="proj-desc">Hackathon TB chest X-ray classifier, audited and rebuilt: the original 95.69% was measured on training data. With a leakage-safe split and a 621-image held-out test set, fine-tuned ResNet50 reaches 96.0% TB recall at 99.6% specificity. Long-term goal: skeletal TB.</div>
+            <div class="proj-tags"><span class="proj-tag">PyTorch</span><span class="proj-tag">ResNet50</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">imagehash</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/OsteoDetect" target="_blank">GitHub</a>
             </div>
@@ -280,7 +280,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
         <div class="about-body reveal d2">
           <p>Final-year B.Tech CSE student at COER University, Roorkee. My work centres on one question: when a model flags something as abnormal, can we trust it, and can we explain it?</p>
           <p>Two IIT Roorkee research internships: CNN weed detection on agricultural imagery, and 10 anomaly detection algorithms implemented from scratch in pure Python. Since July 2026 I've been an AIML intern at Sun Mobility, Bangalore, working with live production systems.</p>
-          <p>Every project is deployed and evaluated against honest baselines, not left as notebook work.</p>
+          <p>Every project is evaluated against honest baselines, and three have live demos.</p>
           <p>Languages: English, Hindi, and German (A2 level, Goethe-Institut New Delhi; preparing for B1–B2).</p>
         </div>
         <div class="about-cards reveal d3">
@@ -323,7 +323,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           </div>
           <div class="domain-row">
             <div class="domain-label">Analytics</div>
-            <div class="chips"><span class="chip hot">SQL</span><span class="chip">Excel</span><span class="chip">Tableau (learning)</span><span class="chip">Power BI (learning)</span></div>
+            <div class="chips"><span class="chip hot">SQL</span><span class="chip">Excel</span></div>
           </div>
           <div class="domain-row">
             <div class="domain-label">Currently Learning</div>
@@ -332,9 +332,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
         </div>
         <div class="skills-grid reveal d3">
           <div class="sg"><div class="sg-name">Languages</div><div class="chips"><span class="chip hot">Python</span><span class="chip">C++</span><span class="chip hot">SQL</span><span class="chip">HTML/CSS</span></div></div>
-          <div class="sg"><div class="sg-name">AI / ML / DL</div><div class="chips"><span class="chip hot">PyTorch</span><span class="chip hot">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip hot">XGBoost</span><span class="chip">OpenCV</span></div></div>
-          <div class="sg"><div class="sg-name">Methods</div><div class="chips"><span class="chip hot">LSTM-Autoencoders</span><span class="chip">Isolation Forest</span><span class="chip hot">SHAP</span><span class="chip">Grad-CAM</span><span class="chip">CNNs</span></div></div>
-          <div class="sg"><div class="sg-name">RAG / LLM</div><div class="chips"><span class="chip hot">FAISS</span><span class="chip">BM25</span><span class="chip">LangChain</span><span class="chip">Cross-encoders</span></div></div>
+          <div class="sg"><div class="sg-name">AI / ML / DL</div><div class="chips"><span class="chip hot">PyTorch</span><span class="chip hot">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip hot">XGBoost</span></div></div>
+          <div class="sg"><div class="sg-name">Methods</div><div class="chips"><span class="chip hot">LSTM-Autoencoders</span><span class="chip">Isolation Forest</span><span class="chip hot">SHAP</span><span class="chip">CNNs</span></div></div>
+          <div class="sg"><div class="sg-name">RAG / LLM</div><div class="chips"><span class="chip hot">FAISS</span><span class="chip">BM25</span><span class="chip">LangChain</span><span class="chip">Cross-encoders</span><span class="chip">Ollama</span><span class="chip">Claude API</span></div></div>
           <div class="sg"><div class="sg-name">Deployment</div><div class="chips"><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">Git/GitHub</span></div></div>
           <div class="sg"><div class="sg-name">Web</div><div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">JavaScript</span></div></div>
         </div>
@@ -358,7 +358,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
             <div class="tl-dot cyan"></div>
             <div class="tl-meta"><span class="tl-role">AIML Intern</span><span class="tl-period">Jul 2026 – Present</span></div>
             <div class="tl-place">Sun Mobility, Bangalore</div>
-            <div class="tl-detail">Architecting a role-based portal across 9 workspaces, integrating 6+ live backend microservices with token-based sessions, pagination, search and CSV export. Debugging across the stack and flagging security gaps to the backend team.</div>
+            <div class="tl-detail">Built pyAgent, a local-LLM pipeline (Qwen2.5-3B via Ollama) that turns PRDs into Agile backlogs, cutting runtime 25% while covering every feature. Building a role-based CRM portal for EV fleet onboarding, going live on the company's partner portal: 9 workspaces, 25 REST endpoints, 6 backend services.</div>
           </div>
           <div class="tl-item">
             <div class="tl-dot"></div>
