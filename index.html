@@ -4,15 +4,21 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Aarohi Gaurav Sharma</title>
+<meta name="description" content="Aarohi Gaurav Sharma: ML engineer working on anomaly detection, explainable ML and RAG evaluation."/>
+<meta property="og:title" content="Aarohi Gaurav Sharma"/>
+<meta property="og:description" content="Aarohi Gaurav Sharma: ML engineer working on anomaly detection, explainable ML and RAG evaluation."/>
+<meta property="og:type" content="website"/>
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
 :root{--black:#000;--white:#fff;--off:#e8e4dc;--dim:#666;--dim2:#333;--blue:#4f8fff;--cyan:#00e5ff;}
-html,body{width:100%;height:100%;overflow:hidden;background:var(--black);color:var(--white);font-family:'Inter',sans-serif;cursor:none;}
+html,body{width:100%;height:100%;overflow:hidden;background:var(--black);color:var(--white);font-family:'Inter',sans-serif;}
 .cur{position:fixed;width:8px;height:8px;border-radius:50%;background:#fff;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);mix-blend-mode:difference;transition:width .15s,height .15s;}
 .cur-ring{position:fixed;width:28px;height:28px;border-radius:50%;border:1px solid rgba(255,255,255,0.3);pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .2s,height .2s;}
+.cur,.cur-ring{display:none;}
+@media (hover:hover) and (pointer:fine){html,body{cursor:none;}.cur,.cur-ring{display:block;}}
 body::after{content:'';position:fixed;inset:0;z-index:1;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.03'/%3E%3C/svg%3E");opacity:.6;}
 nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;display:flex;align-items:center;justify-content:space-between;}
 .nav-logo{font-family:'Inter',sans-serif;font-size:11px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--dim);text-decoration:none;}
@@ -29,6 +35,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
 .reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease;}
 .reveal.visible{opacity:1;transform:translateY(0);}
 .reveal.d1{transition-delay:.05s;}.reveal.d2{transition-delay:.15s;}.reveal.d3{transition-delay:.25s;}.reveal.d4{transition-delay:.35s;}.reveal.d5{transition-delay:.45s;}
+@media (prefers-reduced-motion:reduce){.reveal,.reveal.visible{opacity:1;transform:none;transition:none;}}
 .btn{font-size:10px;font-weight:600;padding:10px 24px;border-radius:2px;text-decoration:none;transition:all .2s;letter-spacing:.1em;text-transform:uppercase;display:inline-block;}
 .btn-white{background:#fff;color:#000;border:1px solid #fff;}
 .btn-white:hover{background:transparent;color:#fff;}
@@ -184,14 +191,15 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
         <div class="hero-intro-sm reveal d1">Introducing</div>
         <h1 class="hero-name-big reveal d2">AAROHI<span class="name-outline">GAURAV SHARMA</span></h1>
         <div class="hero-bottom reveal d3">
-          <p class="hero-sub-line">AIML Intern @ Sun Mobility &middot; Research Intern @ IIT Roorkee &times; 2<br>Anomaly detection, explainable ML, and honest evaluation.</p>
+          <p class="hero-sub-line">Intern @ Sun Mobility &middot; Research Intern @ IIT Roorkee &times; 2<br>Anomaly detection, explainable ML, and honest evaluation.</p>
           <div class="hero-ctas" style="margin-bottom:1.5rem;">
             <a class="btn btn-white" href="https://github.com/aarohi1822" target="_blank">GitHub</a>
             <a class="btn btn-outline" href="https://www.linkedin.com/in/aarohig-sharma22/" target="_blank">LinkedIn</a>
             <a class="btn btn-outline" href="mailto:aarohisharma2922@gmail.com">Email</a>
+            <a class="btn btn-outline" href="Aarohi_Gaurav_Sharma_Resume.pdf" target="_blank">Resume</a>
           </div>
           <div class="hero-stats">
-            <div><div class="h-stat-n">3</div><div class="h-stat-l">ML/AI Internships</div></div>
+            <div><div class="h-stat-n">3</div><div class="h-stat-l">Internships</div></div>
             <div><div class="h-stat-n">3</div><div class="h-stat-l">Live Demos</div></div>
             <div><div class="h-stat-n">7.73</div><div class="h-stat-l">CGPA</div></div>
             <div><div class="h-stat-n">10</div><div class="h-stat-l">Algorithms From Scratch</div></div>
@@ -217,7 +225,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-violet">FYP · XAI</span>
           <div class="proj-content">
             <div class="proj-title">TurbXplain</div>
-            <div class="proj-desc">LSTM + XGBoost ensemble for Remaining Useful Life prediction on NASA C-MAPSS FD001: RMSE 14.33 ± 0.63 (R² 0.87, 5 seeds) on the official test protocol. A 5-seed ablation showed the ensemble's gain is smaller than seed noise. SHAP explanations of the XGBoost component; FastAPI service at 2.3 ms per prediction.</div>
+            <div class="proj-desc">LSTM + XGBoost ensemble for Remaining Useful Life prediction on NASA C-MAPSS FD001: RMSE 14.33 ± 0.63 (R² 0.87, 5 seeds) on the official test protocol. The ensemble beat the LSTM alone in every seed, though the gain is within seed-to-seed spread. SHAP explanations and a FastAPI service (2.3 ms median per window including SHAP).</div>
             <div class="proj-tags"><span class="proj-tag">PyTorch</span><span class="proj-tag">XGBoost</span><span class="proj-tag">SHAP</span><span class="proj-tag">FastAPI</span><span class="proj-tag">Streamlit</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/TurbXplain" target="_blank">GitHub</a>
@@ -231,7 +239,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-cyan">Anomaly Detection</span>
           <div class="proj-content">
             <div class="proj-title">NetSentrix</div>
-            <div class="proj-desc">Per-channel LSTM-Autoencoders on NASA SMAP/MSL telemetry (81 channels, 509K+ test points), benchmarked against Isolation Forest and a one-line baseline. The baseline caught more events (55/68 vs 30/68); the LSTM-AE raised far fewer false alarms (0.58 vs 3.27 per 1k points). Root-cause attribution validated on 1,000 injected anomalies.</div>
+            <div class="proj-desc">Per-channel LSTM-Autoencoders on NASA SMAP/MSL telemetry (81 channels, 509K+ test points). The LSTM-AE led on strict F1 (0.424 vs 0.227) with 5.6× fewer false alarms (0.58 vs 3.27 per 1k points), while a one-line baseline caught more events (55/68 vs 30/68). Root-cause attribution validated on 1,000 injected anomalies.</div>
             <div class="proj-tags"><span class="proj-tag">TensorFlow</span><span class="proj-tag">LSTM-AE</span><span class="proj-tag">Isolation Forest</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">Streamlit</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/NetSentrix" target="_blank">GitHub</a>
@@ -259,7 +267,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           <span class="proj-badge badge-red">Medical AI · Hackathon</span>
           <div class="proj-content">
             <div class="proj-title">OsteoDetect</div>
-            <div class="proj-desc">Hackathon TB chest X-ray classifier, audited and rebuilt: the original 95.69% was measured on training data. With a leakage-safe split and a 621-image held-out test set, fine-tuned ResNet50 reaches 96.0% TB recall at 99.6% specificity. Long-term goal: skeletal TB.</div>
+            <div class="proj-desc">Hackathon TB chest X-ray classifier, audited and rebuilt: the original 95.69% was measured on training data. With image-hash duplicate grouping and a 621-image held-out test set, fine-tuned ResNet50 reaches 96.0% TB recall (ROC-AUC 0.999); a within-source check (n = 110, 93.1% recall) shows a hospital-source shortcut the headline numbers can't rule out. Long-term goal: skeletal TB.</div>
             <div class="proj-tags"><span class="proj-tag">PyTorch</span><span class="proj-tag">ResNet50</span><span class="proj-tag">scikit-learn</span><span class="proj-tag">imagehash</span></div>
             <div class="proj-links">
               <a class="proj-link" href="https://github.com/aarohi1822/OsteoDetect" target="_blank">GitHub</a>
@@ -279,7 +287,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
       <div class="about-split">
         <div class="about-body reveal d2">
           <p>Final-year B.Tech CSE student at COER University, Roorkee. My work centres on one question: when a model flags something as abnormal, can we trust it, and can we explain it?</p>
-          <p>Two IIT Roorkee research internships: CNN weed detection on agricultural imagery, and 10 anomaly detection algorithms implemented from scratch in pure Python. Since July 2026 I've been an AIML intern at Sun Mobility, Bangalore, working with live production systems.</p>
+          <p>Two IIT Roorkee research internships: CNN weed detection on agricultural imagery, and 10 anomaly detection algorithms implemented from scratch in pure Python. Since July 2026 I've been an intern at Sun Mobility, Bangalore, working on LLM tooling and production web systems.</p>
           <p>Every project is evaluated against honest baselines, and three have live demos.</p>
           <p>Languages: English, Hindi, and German (A2 level, Goethe-Institut New Delhi; preparing for B1–B2).</p>
         </div>
@@ -291,7 +299,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           </div>
           <div class="a-card">
             <div class="a-card-label">Current Role</div>
-            <div class="a-card-val">AIML Intern · Sun Mobility</div>
+            <div class="a-card-val">Intern · Sun Mobility</div>
             <div class="a-card-sub">Bangalore · Jul 2026 – Present</div>
           </div>
           <div class="a-card">
@@ -301,8 +309,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           </div>
           <div class="a-card">
             <div class="a-card-label">Open To</div>
-            <div class="a-card-val">Research Internships · Collaborations</div>
-            <div class="a-card-sub">ML engineering · Data analyst roles</div>
+            <div class="a-card-val">AI/ML Roles · Research Internships</div>
+            <div class="a-card-sub">ML engineering · Data science · SDE with ML</div>
           </div>
         </div>
       </div>
@@ -323,7 +331,7 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           </div>
           <div class="domain-row">
             <div class="domain-label">Analytics</div>
-            <div class="chips"><span class="chip hot">SQL</span><span class="chip">Excel</span></div>
+            <div class="chips"><span class="chip hot">SQL</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Excel</span></div>
           </div>
           <div class="domain-row">
             <div class="domain-label">Currently Learning</div>
@@ -331,12 +339,12 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
           </div>
         </div>
         <div class="skills-grid reveal d3">
-          <div class="sg"><div class="sg-name">Languages</div><div class="chips"><span class="chip hot">Python</span><span class="chip">C++</span><span class="chip hot">SQL</span><span class="chip">HTML/CSS</span></div></div>
-          <div class="sg"><div class="sg-name">AI / ML / DL</div><div class="chips"><span class="chip hot">PyTorch</span><span class="chip hot">TensorFlow</span><span class="chip">Keras</span><span class="chip">Scikit-learn</span><span class="chip hot">XGBoost</span></div></div>
+          <div class="sg"><div class="sg-name">Languages</div><div class="chips"><span class="chip hot">Python</span><span class="chip hot">SQL</span><span class="chip">C++</span><span class="chip">TypeScript</span></div></div>
+          <div class="sg"><div class="sg-name">AI / ML / DL</div><div class="chips"><span class="chip hot">PyTorch</span><span class="chip hot">TensorFlow</span><span class="chip">Scikit-learn</span><span class="chip hot">XGBoost</span></div></div>
           <div class="sg"><div class="sg-name">Methods</div><div class="chips"><span class="chip hot">LSTM-Autoencoders</span><span class="chip">Isolation Forest</span><span class="chip hot">SHAP</span><span class="chip">CNNs</span></div></div>
           <div class="sg"><div class="sg-name">RAG / LLM</div><div class="chips"><span class="chip hot">FAISS</span><span class="chip">BM25</span><span class="chip">LangChain</span><span class="chip">Cross-encoders</span><span class="chip">Ollama</span><span class="chip">Claude API</span></div></div>
-          <div class="sg"><div class="sg-name">Deployment</div><div class="chips"><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">Git/GitHub</span></div></div>
-          <div class="sg"><div class="sg-name">Web</div><div class="chips"><span class="chip">React</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">JavaScript</span></div></div>
+          <div class="sg"><div class="sg-name">Deployment</div><div class="chips"><span class="chip">FastAPI</span><span class="chip">Streamlit</span><span class="chip">SQLite</span><span class="chip">Git/GitHub</span><span class="chip">Azure DevOps</span></div></div>
+          <div class="sg"><div class="sg-name">Web</div><div class="chips"><span class="chip">Angular</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Vite</span><span class="chip">Tailwind CSS</span><span class="chip">Firebase</span></div></div>
         </div>
       </div>
     </div>
@@ -356,9 +364,9 @@ nav{position:fixed;top:0;left:0;right:0;z-index:100;padding:1.5rem 2.5rem;displa
 
           <div class="tl-item">
             <div class="tl-dot cyan"></div>
-            <div class="tl-meta"><span class="tl-role">AIML Intern</span><span class="tl-period">Jul 2026 – Present</span></div>
+            <div class="tl-meta"><span class="tl-role">Intern</span><span class="tl-period">Jul 2026 – Present</span></div>
             <div class="tl-place">Sun Mobility, Bangalore</div>
-            <div class="tl-detail">Built pyAgent, a local-LLM pipeline (Qwen2.5-3B via Ollama) that turns PRDs into Agile backlogs, cutting runtime 25% while covering every feature. Building a role-based CRM portal for EV fleet onboarding, going live on the company's partner portal: 9 workspaces, 25 REST endpoints, 6 backend services.</div>
+            <div class="tl-detail">Built pyAgent, a local-first LLM pipeline (Qwen2.5-3B via Ollama, opt-in Claude API backend) that turns PRDs into Agile backlogs, cutting runtime 25% while covering every feature. Upgraded a production partner portal (~680 TypeScript files) from Angular 8.1 to 12, one major version at a time. Built a role-based CRM portal for EV fleet onboarding: 9 workspaces, 25 REST endpoints.</div>
           </div>
           <div class="tl-item">
             <div class="tl-dot"></div>
@@ -416,20 +424,22 @@ document.querySelectorAll('a,button,.dot,.nav-link').forEach(el=>{
 const scroller=document.getElementById('scroller'),sections=document.querySelectorAll('.pg'),dots=document.querySelectorAll('.dot'),navLinks=document.querySelectorAll('.nav-link'),pgCur=document.getElementById('pg-cur');
 const nums=['01','02','03','04','05','06'];
 let targetY=0,currentY=0;const EASE=0.075;
+const reduceMQ=window.matchMedia('(prefers-reduced-motion: reduce)');
 function maxScroll(){return scroller.offsetHeight-window.innerHeight;}
 function clamp(v,a,b){return Math.max(a,Math.min(b,v));}
-function secIdx(y){return Math.round(clamp(y/window.innerHeight,0,sections.length-1));}
+function secTop(i){const s=sections[i];return s?s.offsetTop:0;}
+function secIdx(y){const probe=y+window.innerHeight*0.35;let i=0;sections.forEach((s,j)=>{if(s.offsetTop<=probe)i=j;});if(y>=maxScroll()-2)i=sections.length-1;return i;}
 function updateNav(y){const i=secIdx(y);dots.forEach((d,j)=>d.classList.toggle('active',j===i));navLinks.forEach((l,j)=>l.classList.toggle('active',j===i));pgCur.textContent=nums[i]||'01';}
-function revealCheck(y){const vh=window.innerHeight;sections.forEach(sec=>{const top=sec.offsetTop-y;const inView=top<vh*0.82&&top+sec.offsetHeight>vh*0.1;sec.querySelectorAll('.reveal').forEach(el=>el.classList.toggle('visible',inView));});}
-function tick(){currentY+=(targetY-currentY)*EASE;scroller.style.transform=`translateY(${-currentY}px)`;updateNav(currentY);revealCheck(currentY);requestAnimationFrame(tick);}
+function revealCheck(y){if(reduceMQ.matches){document.querySelectorAll('.reveal').forEach(el=>el.classList.add('visible'));return;}const vh=window.innerHeight;sections.forEach(sec=>{const top=sec.offsetTop-y;const inView=top<vh*0.82&&top+sec.offsetHeight>vh*0.1;sec.querySelectorAll('.reveal').forEach(el=>el.classList.toggle('visible',inView));});}
+function tick(){if(reduceMQ.matches)currentY=targetY;else currentY+=(targetY-currentY)*EASE;scroller.style.transform=`translateY(${-currentY}px)`;updateNav(currentY);revealCheck(currentY);requestAnimationFrame(tick);}
 requestAnimationFrame(tick);
 window.addEventListener('wheel',e=>{e.preventDefault();targetY=clamp(targetY+e.deltaY*0.9,0,maxScroll());},{passive:false});
 let tl=0,tv=0,tt=0;
 window.addEventListener('touchstart',e=>{tl=e.touches[0].clientY;tv=0;tt=Date.now();},{passive:true});
 window.addEventListener('touchmove',e=>{const y=e.touches[0].clientY,d=tl-y,now=Date.now();tv=d/(now-tt+1)*16;tl=y;tt=now;targetY=clamp(targetY+d,0,maxScroll());},{passive:true});
 window.addEventListener('touchend',()=>{targetY=clamp(targetY+tv*10,0,maxScroll());});
-dots.forEach(d=>d.addEventListener('click',()=>{targetY=clamp(parseInt(d.dataset.index)*window.innerHeight,0,maxScroll());}));
-navLinks.forEach(l=>l.addEventListener('click',()=>{targetY=clamp(parseInt(l.dataset.target)*window.innerHeight,0,maxScroll());}));
+dots.forEach(d=>d.addEventListener('click',()=>{targetY=clamp(secTop(parseInt(d.dataset.index)),0,maxScroll());}));
+navLinks.forEach(l=>l.addEventListener('click',()=>{targetY=clamp(secTop(parseInt(l.dataset.target)),0,maxScroll());}));
 window.addEventListener('keydown',e=>{const vh=window.innerHeight;if(e.key==='ArrowDown'||e.key==='PageDown')targetY=clamp(targetY+vh,0,maxScroll());if(e.key==='ArrowUp'||e.key==='PageUp')targetY=clamp(targetY-vh,0,maxScroll());});
 setTimeout(()=>revealCheck(0),100);
 </script>
